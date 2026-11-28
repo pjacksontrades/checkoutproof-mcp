@@ -40,3 +40,6 @@ The free tools check one page. The audit covers **every page of your funnel, all
 ## License
 
 MIT
+
+
+[![MCP](https://glama.ai/mcp/servers/pjacksontrades/checkoutproof-mcp/badge)](https://glama.ai/mcp/servers/pjacksontrades/checkoutproof-mcp)
